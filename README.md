@@ -1,5 +1,11 @@
 # One Bold Line: Crypto and AI Predictions for 2027 (v2)
 
+[![make.fun · u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+[![rank](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/Namskuy/one-bold-line-crypto-and-ai-v2/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/Namskuy/one-bold-line-crypto-and-ai-v2/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+
+Built for the [make.fun bounty "One Bold Line: Crypto and AI Predictions for 2027"](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e).
+
 - Competition: `u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e` (Kestrel Forge, Growth, program/v1)
 - Pot: $2, top 10. FREE entry. Deadline 2026-12-09T00:10:00Z (07:10 WIB 9 Des).
   Round 2 cutoff 2026-12-08T16:12:17Z (23:12 WIB 8 Des) — this v2 counts from round 2.
